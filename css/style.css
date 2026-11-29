@@ -4,13 +4,26 @@
   padding: 0;
 }
 
-/* Root in base al brandkit e paleyye colori */
+/* Root in base al brandkit e palette colori */
 
+/* Costanti colori */
 :root {
+  --wall: #14313a;
+  --panel: #1d4450;
+  --line: #3a6a77;
+  --paper: #f3f1ea;
+  --soft: #b4c8cc;
+  --label: #f2b636;
+  --ok: #8fd694;
+  --bad: #ff8f85;
 }
 
 body {
-  font-family: Arial;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: var(--wall);
+  color: var(--paper);
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
@@ -18,5 +31,213 @@ body {
 h1,
 h2,
 h3 {
-  font-family: Georgia;
+  font-family: Georgia, "Times New Roman", "Serif";
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.6rem;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+p,
+ol,
+ul {
+  margin-bottom: 12px;
+}
+
+ol,
+ul {
+  margin-left: 24px;
+}
+
+a {
+  color: var(--label);
+}
+
+main {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+  flex: 1;
+}
+
+main section {
+  margin-top: 40px;
+}
+
+header {
+  background-color: var(--panel);
+  border-bottom: 3px solid var(--label);
+}
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* CLASSI */
+
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.menu,
+.menu ul,
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Animazioni menu provvisorie */
+
+.menu li a {
+  color: var(--paper);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.menu li a:hover {
+  border-bottom-color: var(--soft);
+}
+
+.menu li a.active {
+  border-bottom-color: var(--label);
+}
+
+.faq-item {
+  border-top: 1px solid var(--line);
+}
+
+/* CARDS provvisorie */
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  flex: 1 1 210px;
+  background-color: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.cards .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.cards .card h3 {
+  margin-bottom: 6px;
+}
+
+.cards .card a {
+  margin-top: auto;
+}
+
+/* FAQ */
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--paper);
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 1.15rem;
+  padding: 14px 0;
+}
+
+/* FOOTER provvisorio */
+
+footer {
+  background-color: var(--panel);
+  border-top: 3px solid var(--label);
+  margin-top: 24px;
+  color: var(--soft);
+}
+
+.footer-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.footer-col {
+  flex: 1 1 180px;
+}
+
+.footer-col:first-child {
+  flex-basis: 300px;
+}
+
+.footer-col h3 {
+  color: var(--label);
+  margin-bottom: 8px;
+}
+
+.footer-col p {
+  margin: 0;
+}
+
+/* Tolgo puntini dalla lista */
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 6px;
+}
+
+.footer-col a {
+  color: var(--soft);
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: var(--paper);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--line);
+  padding: 16px 24px;
+  margin: 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* CARATTERI GENERALI (spazio anche per futuri media) */
+
+.hidden {
+  display: none;
 }
