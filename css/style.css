@@ -110,6 +110,11 @@ nav {
   gap: 18px;
 }
 
+.menu ul {
+  list-style: none;
+  margin: 0;
+}
+
 /* Animazioni menu provvisorie */
 
 .menu li a {
@@ -126,8 +131,57 @@ nav {
   border-bottom-color: var(--label);
 }
 
-.faq-item {
-  border-top: 1px solid var(--line);
+/* BOTTONI */
+
+.menu-button {
+  display: none;
+  background: none;
+  color: var(--paper);
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 1rem;
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--label);
+  color: var(--wall);
+  border: 2px solid var(--label);
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+
+  /* Possibille aggiunta di animazione?? */
+}
+
+.button:hover {
+  background-color: var(--paper);
+  border-color: var(--papper);
+}
+
+.secondary {
+  background-color: transparent;
+  color: var(--paper);
+  border-color: var(--line);
+}
+
+.secondary:hover {
+  background-color: var(--label);
+  border-color: var(--soft);
+}
+
+.small {
+  padding: 5px 12px;
+  font-size: 0.9rem;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
 }
 
 /* CARDS provvisorie */
@@ -139,6 +193,15 @@ nav {
 }
 
 .card {
+  flex: 1 1 210px;
+  background-color: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.card,
+.disc-card {
   flex: 1 1 210px;
   background-color: var(--panel);
   border: 1px solid var(--line);
@@ -159,6 +222,66 @@ nav {
   margin-top: auto;
 }
 
+/* DISCO */
+
+.disc {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #151515;
+  box-shadow:
+    inset 0 0 0 8px #202020,
+    inset 0 0 0 9px #3a3a3a,
+    inset 0 0 0 20px #202020,
+    inset 0 0 0 21px #3a3a3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.disc-label {
+  width: 38%;
+  height: 38%;
+  border-radius: 50%;
+  background-color: var(--label);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.disc-hole {
+  width: 16%;
+  height: 16%;
+  border-radius: 50%;
+  background-color: var(--wall);
+}
+
+.hero-disc {
+  width: 240px;
+  height: 240px;
+  /* ANIMAZIONE QUI SUCCESSIVAMENTE */
+}
+
+/* HERO */
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.hero > div:first-child {
+  flex: 1 1 380px;
+}
+
+.lead {
+  font-size: 1.15rem;
+  max-width: 60ch;
+}
+
 /* FAQ */
 
 .faq-question {
@@ -170,6 +293,10 @@ nav {
   font-family: "Georgia", "Times New Roman", serif;
   font-size: 1.15rem;
   padding: 14px 0;
+}
+
+.faq-item {
+  border-top: 1px solid var(--line);
 }
 
 /* FOOTER provvisorio */
@@ -240,4 +367,12 @@ footer {
 
 .hidden {
   display: none;
+}
+
+.success {
+  color: var(--ok);
+}
+
+.error {
+  color: var(--bad);
 }

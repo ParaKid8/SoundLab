@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Soundlab - Strumenti, Giochi e collezione di dischi</title>
+    <meta name="author" content="Antonio Ottolini (ParaKid8)" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -22,6 +23,7 @@
           <div class="user-area">
             <span id="user-name">Ospite</span>
             <a id="login-link" class="button small" href="login.html">Accedi</a>
+            <button id="logout-button" class="button small secondary hidden">Esci</button>
           </div>
         </div>
       </nav>
@@ -45,6 +47,10 @@
             <a href="minigiochi.html" class="button secondary">Gioca</a>
             <a href="collezione.html" class="button secondary">Collezione</a>
           </div>
+        </div>
+        <!-- Prova disco nella home (da ridefinire) -->
+        <div class="hero-disc disc" aria-hidden="true">
+          <div class="disc-label"><div class="disc-hole"></div></div>
         </div>
       </section>
 
@@ -78,9 +84,9 @@
       <section>
         <h2>Come funziona</h2>
         <ol>
-          <li>Lista Funzioni 1</li>
-          <li>LLista Funzioni 2</li>
-          <li>Lista funzioni 3</li>
+          <li>Scegli una sezione dal menu: puoi usare tutto anche in modalità ospite</li>
+          <li>Se vuoi, accedi con delle credenziali</li>
+          <li>I dati relativi al tuo account si salveranno in locale nel tuo browser</li>
         </ol>
       </section>
 
@@ -89,9 +95,9 @@
       <section>
         <h2>La tua attività</h2>
         <ul class="stats">
-          <li>Test li</li>
-          <li>Test li 2</li>
-          <li>Test li 3</li>
+          <li><strong>0</strong> dischi in collezione</li>
+          <li><strong>0 su 10</strong> a "indovina la nota"</li>
+          <li><strong>0</strong> livelli a Simon musicale</li>
         </ul>
       </section>
 
@@ -100,12 +106,12 @@
       <section>
         <h2>Domande Frequenti (FAQ)</h2>
         <div class="faq-item">
-          <button class="faq-question">Domanda 1</button>
-          <p class="faq-answer">Risposta 1</p>
+          <button class="faq-question">Serve fare il login?</button>
+          <p class="faq-answer">No, da ospite si usa tutto. Il login è simulato e serve solo a tenere separati i dati di chi usa lo stesso browser</p>
         </div>
         <div class="faq-item">
-          <button class="faq-question">Domanda 2</button>
-          <p class="faq-answer">Risposta 2</p>
+          <button class="faq-question">Dove vengono salvati i dati?</button>
+          <p class="faq-answer">Nel localStorage del browser (prima idea)</p>
         </div>
         <div class="faq-item">
           <button class="faq-question">Domanda 3</button>
@@ -124,7 +130,7 @@
           <div class="footer-col">
             <h3>Naviga</h3>
             <ul>
-              <li><a href="idnex.html">Home</a></li>
+              <li><a href="index.html">Home</a></li>
               <li><a href="strumenti.html">Strumenti</a></li>
               <li><a href="collezione.html">Collezione</a></li>
               <li><a href="profilo.html">Profilo</a></li>
