@@ -8,7 +8,119 @@
   </head>
   <body>
     <header>
-      <nav></nav>
+      <nav>
+        <a class="brand" href="index.html">SoundLab</a>
+        <button id="menu-button" class="menu-button">Menu</button>
+        <div id="menu" class="menu">
+          <ul>
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="strumenti.html">Strumenti</a></li>
+            <li><a href="minigiochi.html">Minigiochi</a></li>
+            <li><a href="collezione.html">Collezione</a></li>
+            <li><a href="profilo.html">Profilo</a></li>
+          </ul>
+          <div class="user-area">
+            <span id="user-name">Ospite</span>
+          </div>
+        </div>
+      </nav>
     </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>SoundLab</h1>
+          <p class="lead">
+            Soundlab è una Web Application pensata per chi ama la musica. Puoi usare un pianoforte o una drum pad nella sezione strumenti, metterti alla prova
+            con sfide, collezionare CD e vinili
+          </p>
+          <p id="welcome-text">SoundLab modalità Ospite (Testing)</p>
+          <div id="guest-actions" class="actions">
+            <a href="login.html" class="button">Accedi</a>
+            <a href="strumenti.html" class="button secondary">Continua come ospite</a>
+          </div>
+          <div id="user-actions" class="actions hidden">
+            <a href="strumenti.html" class="button">Suona</a>
+            <a href="minigiochi.html" class="button secondary">Gioca</a>
+            <a href="collezione.html" class="button secondary">Collezione</a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Cosa si può fare</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Test Card</h3>
+            <p>Test Card 1</p>
+            <a href="link.html">Vai a Test</a>
+          </article>
+          <article class="card">
+            <h3>Test Card 2</h3>
+            <p>Test Card 2</p>
+            <a href="link.html">Vai a Test 2</a>
+          </article>
+          <article class="card">
+            <h3>Test Card 3</h3>
+            <p>Test Card 3</p>
+            <a href="link.html">Vai a Test 3</a>
+          </article>
+          <article class="card">
+            <h3>Test Card 4</h3>
+            <p>Test Card 4</p>
+            <a href="link.html">Vai a Test 4</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Sezione funzioni -->
+      <section>
+        <h2>Altra sezione (Come Funziona)</h2>
+        <ol>
+          <li>Lista Funzioni 1</li>
+          <li>LLista Funzioni 2</li>
+          <li>Lista funzioni 3</li>
+        </ol>
+      </section>
+
+      <!-- Sezione attività -->
+
+      <section>
+        <h2>Attività</h2>
+        <ul class="stats">
+          <li>Test li</li>
+          <li>Test li 2</li>
+          <li>Test li 3</li>
+        </ul>
+      </section>
+
+      <!-- FAQ?? -->
+
+      <section>
+        <h2>Domande Frequenti (FAQ)</h2>
+        <div class="faq-item">
+          <button>Domanda 1</button>
+          <p>Risposta 1</p>
+        </div>
+        <div class="faq-item">
+          <button>Domanda 2</button>
+          <p>Risposta 2</p>
+        </div>
+        <div class="faq-item">
+          <button>Domanda 3</button>
+          <p>Risposta 3</p>
+        </div>
+      </section>
+
+      <!-- Footer -->
+
+      <footer>
+        <div class="footer"></div>
+      </footer>
+    </main>
+
+    <!-- JS -->
+    <script src="js/common.js"></script>
+    <script src="js/home.js"></script>
   </body>
 </html>
