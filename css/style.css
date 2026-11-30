@@ -184,7 +184,15 @@ nav {
   cursor: default;
 }
 
-/* CARDS provvisorie */
+/* FEATURES SECONDARIE BOTTONI */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--paper);
+  outline-offset: 2px;
+}
+
+/* CARDS */
 
 .cards {
   display: flex;
@@ -220,6 +228,22 @@ nav {
 
 .cards .card a {
   margin-top: auto;
+}
+
+/* STATS */
+
+.stats {
+  list-style: none;
+  margin-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+}
+
+.stats strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  color: var(--label);
 }
 
 /* DISCO */
@@ -293,10 +317,24 @@ nav {
   font-family: "Georgia", "Times New Roman", serif;
   font-size: 1.15rem;
   padding: 14px 0;
+  cursor: pointer;
+}
+
+.faq-question:hover {
+  color: var(--label);
 }
 
 .faq-item {
   border-top: 1px solid var(--line);
+}
+
+.faq-answer {
+  display: none;
+  color: var(--soft);
+}
+
+.faq-answer.open {
+  display: block;
 }
 
 /* FOOTER provvisorio */
@@ -364,6 +402,13 @@ footer {
 }
 
 /* CARATTERI GENERALI (spazio anche per futuri media) */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
 
 .hidden {
   display: none;

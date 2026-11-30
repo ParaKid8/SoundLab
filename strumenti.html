@@ -1,9 +1,69 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Strumenti - SoundLab</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="index.html">SoundLab</a>
+        <button id="menu-button" class="menu-button">Menu</button>
+        <div id="menu" class="menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="strumenti.html" class="active" aria-current="page">Strumenti</a></li>
+            <li><a href="minigiochi.html">Minigiochi</a></li>
+            <li><a href="collezione.html">Collezione</a></li>
+            <li><a href="profilo.html">Profilo</a></li>
+          </ul>
+          <div class="user-area">
+            <span id="user-name">Ospite</span>
+            <a id="login-link" class="button small" href="login.html">Accedi</a>
+            <button id="logout-button" class="button small secondary hidden">Esci</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+
+    <main>
+      <h1>Strumenti</h1>
+      <p>Clicca i tasti oppure suona</p>
+
+      <!-- VOLUME -->
+      <div class="volume-control">
+        <label for="volume">Volume</label>
+        <input type="range" id="volume" min="0" max="1" step="0.05" value="0.6" />
+        <span id="volume-value">60%</span>
+      </div>
+
+      <!--  PIANOFORTE -->
+      <section>
+        <h2>Pianoforte</h2>
+        <div id="piano" class="piano"></div>
+        <p class="hint">Tastiera: tasti vari</p>
+      </section>
+
+      <!-- DRUM MACHINE -->
+      <section>
+        <h2>Drum Machine</h2>
+        <div id="drum-pads" class="pads"></div>
+        <p class="hint">Tastiera: Tasti vari</p>
+      </section>
+
+      <section>
+        <h2>Ultime note suonate</h2>
+        <p id="log-empty">Ancora nessuna nota suonata</p>
+        <ul id="played-log" class="log"></ul>
+        <button id="clear-log" class="button secondary">Svuota registro</button>
+      </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/instruments.js"></script>
+  </body>
 </html>
