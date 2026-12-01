@@ -306,7 +306,10 @@ button:focus-visible {
   font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
-  /* ANIMAZIONE QUI IN FUTURO */
+  transition:
+    background-color 0.1s,
+    transform 0.1s,
+    opacity 0.1s;
 }
 
 .piano-key {
@@ -326,6 +329,21 @@ button:focus-visible {
   color: var(--paper);
   border: 2px solid var(--line);
   border-radius: 8px;
+}
+
+.piano-key small,
+.drum-pad small {
+  font-weight: normal;
+  opacity: 0.75;
+}
+
+.pressed {
+  background-color: var(--label);
+  transform: translateY(4px);
+}
+
+.drum-pad.pressed {
+  color: var(--wall);
 }
 
 /* VOLUME */
