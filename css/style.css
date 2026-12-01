@@ -287,6 +287,114 @@ button:focus-visible {
   /* ANIMAZIONE QUI SUCCESSIVAMENTE */
 }
 
+/* INSTRUMENTS PAGE */
+
+.piano,
+.pads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.piano-key,
+.drum-pad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  /* ANIMAZIONE QUI IN FUTURO */
+}
+
+.piano-key {
+  flex: 1;
+  min-height: 190px;
+  background-color: var(--paper);
+  color: var(--wall);
+  border-radius: 0 0 8px 8px;
+  padding: 12px 4px;
+}
+
+.drum-pad {
+  flex: 1 1 30%;
+  min-height: 96px;
+  justify-content: center;
+  background-color: var(--panel);
+  color: var(--paper);
+  border: 2px solid var(--line);
+  border-radius: 8px;
+}
+
+/* VOLUME */
+
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 440px;
+  background-color: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 18px;
+}
+
+.volume-control label {
+  margin: 0;
+}
+
+.volume-control span {
+  min-width: 3.5ch;
+  text-align: right;
+  font-weight: bold;
+  color: var(--label);
+}
+
+input[type="range"] {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background-color: var(--line);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--label);
+  border: 3px solid var(--paper);
+  transition: transform 0.15s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--label);
+  border: 3px solid var(--paper);
+}
+
+input[type="range"]:hover::-webkit-slider-thumb {
+  transform: scale(1.15);
+}
+
+.log {
+  list-style: none;
+  margin-left: 0;
+}
+
+.log li {
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line);
+}
+
 /* HERO */
 
 .hero {
