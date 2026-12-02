@@ -540,6 +540,11 @@ footer {
   display: none;
 }
 
+.message {
+  min-height: 1.6em;
+  margin-top: 10px;
+}
+
 .success {
   color: var(--ok);
 }
