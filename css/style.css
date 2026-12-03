@@ -527,6 +527,12 @@ footer {
   font-size: 0.9rem;
 }
 
+/* MINI-GAMES */
+
+#guess-answers .button {
+  min-width: 110px;
+}
+
 /* CARATTERI GENERALI (spazio anche per futuri media) */
 
 .actions {
