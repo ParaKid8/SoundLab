@@ -284,10 +284,10 @@ button:focus-visible {
 .hero-disc {
   width: 240px;
   height: 240px;
-  /* ANIMAZIONE QUI SUCCESSIVAMENTE */
+  animation: spin 12s linear infinite;
 }
 
-/* INSTRUMENTS PAGE */
+/* INSTRUMENTS PAGE E MINIGIOCHI */
 
 .piano,
 .pads {
@@ -297,7 +297,8 @@ button:focus-visible {
 }
 
 .piano-key,
-.drum-pad {
+.drum-pad,
+.simon-pad {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -531,6 +532,55 @@ footer {
 
 #guess-answers .button {
   min-width: 110px;
+}
+
+.right {
+  background-color: var(--ok);
+  border-color: var(--ok);
+  color: var(--wall);
+}
+
+.wrong {
+  background-color: var(--bad);
+  border-color: var(--bad);
+  color: var(--wall);
+}
+
+.simon-pads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 380px;
+}
+
+.simon-pad {
+  flex: 1 1 40%;
+  height: 110px;
+  justify-content: center;
+  border-radius: 12px;
+  color: var(--wall);
+  opacity: 0.55;
+}
+
+.pad-0 {
+  background-color: #e8554e;
+}
+
+.pad-1 {
+  background-color: #f2b636;
+}
+
+.pad-2 {
+  background-color: #5fc27c;
+}
+
+.pad-3 {
+  background-color: #5aa5e6;
+}
+
+.lit {
+  opacity: 1;
+  transform: scale(1.04);
 }
 
 /* LOGIN FORM */

@@ -3,7 +3,89 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Profilo - SoundLab</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="index.html">SoundLab</a>
+        <button id="menu-button" class="menu-button">Menu</button>
+        <div id="menu" class="menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="strumenti.html">Strumenti</a></li>
+            <li><a href="minigiochi.html">Minigiochi</a></li>
+            <li><a href="collezione.html">Collezione</a></li>
+            <li><a href="profilo.html" class="active" aria-current="page">Profilo</a></li>
+          </ul>
+          <div class="user-area">
+            <span id="user-name">Ospite</span>
+            <a id="login-link" class="button small" href="login.html">Accedi</a>
+            <button id="logout-button" class="button small secondary hidden">
+              Esci
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="narrow">
+      <h1>Profilo</h1>
+
+      <section id="guest-box" class="card">
+        <h2>Profilo ospite</h2>
+        <p>
+          Stai navigando senza accedere: i tuoi dati restano in questo browser.
+        </p>
+        <a href="login.html" class="button">Accedi</a>
+      </section>
+
+      <section id="user-box" class="card hidden">
+        <div class="user-header">
+          <div id="avatar" class="avatar"></div>
+          <div>
+            <h2 id="profile-name"></h2>
+            <p id="last-login"></p>
+          </div>
+        </div>
+        <ul class="details">
+          <li><span>Email</span> <strong id="profile-email"></strong></li>
+          <li><span>Data di nascita</span> <strong id="profile-birth"></strong></li>
+          <li><span>Sesso</span> <strong id="profile-sex"></strong></li>
+        </ul>
+        <button id="profile-logout" class="button secondary">Esci</button>
+      </section>
+
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>SoundLab</h3>
+          <p>
+            Strumenti da suonare, giochi musicali e la tua collezione di vinili
+            e CD, tutto in un posto solo.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Esplora</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="strumenti.html">Strumenti</a></li>
+            <li><a href="minigiochi.html">Minigiochi</a></li>
+            <li><a href="collezione.html">Collezione</a></li>
+            <li><a href="profilo.html">Profilo</a></li>
+          </ul>
+        </div>
+
+
+        <p class="footer-bottom">
+        &copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati
+        restano salvati solo nel tuo browser.
+      </p>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/profile.js"></script>
+  </body>
 </html>

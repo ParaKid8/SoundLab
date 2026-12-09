@@ -41,6 +41,14 @@ function getDataKey(name) {
   return name + "_" + (user === null ? "guest" : user.username.toLowerCase());
 }
 
+function getScores() {
+  return loadData(getDataKey("soundlabScores"), { guessBest: 0, simonBest: 0 });
+}
+
+function saveScores(scores) {
+  saveData(getDataKey("soundlabScores"), scores);
+}
+
 function updateNavbar() {
   const user = getCurrentUser();
   const userName = document.getElementById("user-name");
