@@ -27,5 +27,105 @@
         </div>
       </nav>
     </header>
+
+    <main>
+      <h1>Collezione</h1>
+      <p id="collection-info"></p>
+      <p id="counters"></p>
+
+      <div class="two-columns">
+        <section class="card">
+          <h2>Aggiungi un disco</h2>
+          <form id="add-form" novalidate>
+            <label for="disc-title">Titolo</label>
+            <input type="text" id="disc-title" maxlength="60" />
+
+            <label for="disc-artist">Artista</label>
+            <input type="text" id="disc-artist" maxlength="60" />
+
+            <label for="disc-year">Anno</label>
+            <input type="number" id="disc-year" />
+
+            <fieldset>
+              <legend>Formato</legend>
+              <div class="check">
+                <input type="radio" id="format-vinyl" name="format" value="Vinile" />
+                <label for="format-vinyl">Vinile</label>
+              </div>
+              <div class="check">
+                <input type="radio" id="format-cd" name="format" value="CD" />
+                <label for="format-cd">CD</label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="button">Aggiungi</button>
+            <p id="add-message" class="message" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="card">
+          <h2>Cerca online</h2>
+          <form id="search-form" novalidate>
+            <label for="search-term">Titolo o artista</label>
+            <input type="text" id="search-term" />
+            <button type="submit" id="search-button" class="button">Cerca</button>
+          </form>
+          <p id="search-message" class="message" aria-live="polite"></p>
+          <div id="search-loader" class="loader hidden"></div>
+          <div id="search-results"></div>
+        </section>
+      </div>
+
+      <section>
+        <h2>La tua collezione</h2>
+        <div class="filters">
+          <div>
+            <label for="filter-format">Formato</label>
+            <select id="filter-format">
+              <option value="all">Tutti</option>
+              <option value="Vinile">Vinili</option>
+              <option value="CD">CD</option>
+            </select>
+          </div>
+          <div>
+            <label for="filter-text">Cerca nella collezione</label>
+            <input type="text" id="filter-text" placeholder="Titolo o artista" />
+          </div>
+        </div>
+        <p id="shelf-message" class="message" aria-live="polite"></p>
+        <p id="shelf-empty" class="hidden"></p>
+        <div id="shelf" class="shelf"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>SoundLab</h3>
+          <p>
+            Strumenti da suonare, giochi musicali e la tua collezione di vinili
+            e CD, tutto in un posto solo.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Esplora</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="strumenti.html">Strumenti</a></li>
+            <li><a href="minigiochi.html">Minigiochi</a></li>
+            <li><a href="collezione.html">Collezione</a></li>
+            <li><a href="profilo.html">Profilo</a></li>
+          </ul>
+        </div>
+
+        <p class="footer-bottom">
+          &copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati
+          restano salvati solo nel tuo browser.
+      </p>
+  </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/collection.js"></script>
+    <script src="js/search.js"></script>
   </body>
 </html>

@@ -194,12 +194,17 @@ button:focus-visible {
 
 /* CARDS */
 
-.cards {
+.cards,
+.two-columns,
+.shelf {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
 }
 
+.two-columns .card {
+  flex-basis: 340px;
+}
 .card {
   flex: 1 1 210px;
   background-color: var(--panel);
@@ -285,6 +290,14 @@ button:focus-visible {
   width: 240px;
   height: 240px;
   animation: spin 12s linear infinite;
+}
+
+/* COLLEZIONE */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 /* INSTRUMENTS PAGE E MINIGIOCHI */

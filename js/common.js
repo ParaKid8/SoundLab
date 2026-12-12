@@ -41,12 +41,31 @@ function getDataKey(name) {
   return name + "_" + (user === null ? "guest" : user.username.toLowerCase());
 }
 
+// PUNTEGGI MINIGIOCHI
+
 function getScores() {
   return loadData(getDataKey("soundlabScores"), { guessBest: 0, simonBest: 0 });
 }
 
 function saveScores(scores) {
   saveData(getDataKey("soundlabScores"), scores);
+}
+
+// COLLEZIONE
+
+function getCollection() {
+  return loadData(getDataKey("soundlabCollection"), []);
+}
+
+function saveCollection(list) {
+  saveData(getDataKey("soundlabCollection"), list);
+}
+
+function createDisc(format) {
+  const disc = document.createElement("div");
+  disc.className = format === "CD" ? "disc disc-cd" : "disc";
+  disc.innerHTML = '<div class="disc-label"><div class="disc-hole"></div></div>';
+  return disc;
 }
 
 function updateNavbar() {
