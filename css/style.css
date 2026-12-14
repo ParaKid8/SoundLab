@@ -76,6 +76,54 @@ main section {
   margin-top: 40px;
 }
 
+/* PRIVACY */
+
+.narrow {
+  max-width: 640px;
+}
+
+.hint {
+  color: var(--soft);
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+.notice {
+  background-color: var(--panel);
+  border-left: 4px solid var(--label);
+  border-radius: 4px;
+  padding: 14px 18px;
+  margin: 16px 0;
+}
+
+.toc {
+  background-color: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px 20px 6px;
+}
+
+.toc h2 {
+  font-size: 1.2rem;
+}
+
+.details {
+  list-style: none;
+  margin: 0 0 16px;
+}
+
+.details li {
+  padding: 6px 0;
+  border-top: 1px solid var(--line);
+}
+
+.details span {
+  display: inline-block;
+  min-width: 130px;
+  color: var(--soft);
+}
+/*  */
+
 header {
   background-color: var(--panel);
   border-bottom: 3px solid var(--label);

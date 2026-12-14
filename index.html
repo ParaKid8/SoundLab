@@ -34,13 +34,13 @@
         <div>
           <h1>SoundLab</h1>
           <p class="lead">
-            Soundlab è una Web Application pensata per chi ama la musica. Puoi usare un pianoforte o una drum pad nella sezione strumenti, metterti alla prova
-            con sfide, collezionare CD e vinili
+            SoundLab è una web app per chi ama la musica. Puoi suonare un pianoforte e un drum pad nel browser, metterti alla prova con due giochi e tenere in
+            ordine la tua collezione di vinili e CD.
           </p>
-          <p id="welcome-text">SoundLab modalità Ospite (Testing)</p>
+          <p id="welcome-text">Stai usando SoundLab come ospite: puoi provare tutto senza accedere.</p>
           <div id="guest-actions" class="actions">
             <a href="login.html" class="button">Accedi</a>
-            <a href="strumenti.html" class="button secondary">Continua come ospite</a>
+            <a href="strumenti.html" class="button secondary"> Continua come ospite </a>
           </div>
           <div id="user-actions" class="actions hidden">
             <a href="strumenti.html" class="button">Suona</a>
@@ -48,7 +48,6 @@
             <a href="collezione.html" class="button secondary">Collezione</a>
           </div>
         </div>
-        <!-- Disco Home -->
         <div class="hero-disc disc" aria-hidden="true">
           <div class="disc-label"><div class="disc-hole"></div></div>
         </div>
@@ -59,89 +58,98 @@
         <div class="cards">
           <article class="card">
             <h3>Strumenti</h3>
-            <p>Suona un pianoforte e una drum pad!</p>
+            <p>Un pianoforte a otto tasti e un drum pad a sei riquadri.</p>
             <a href="strumenti.html">Vai agli strumenti</a>
           </article>
           <article class="card">
             <h3>Minigiochi</h3>
-            <p>Gioca a due minigiochi interattivi a tema musicale!</p>
+            <p>Indovina la nota e Simon musicale, per orecchio e memoria.</p>
             <a href="minigiochi.html">Vai ai minigiochi</a>
           </article>
           <article class="card">
             <h3>Collezione</h3>
-            <p>Aggiungi vinili o CD alla tua collezione</p>
+            <p>Aggiungi vinili e CD a mano oppure cercali online.</p>
             <a href="collezione.html">Vai alla collezione</a>
           </article>
           <article class="card">
             <h3>Profilo</h3>
-            <p>Visualizza le statistiche del tuo profilo</p>
+            <p>I tuoi record nei giochi, il riepilogo dei dischi e i dati del tuo account.</p>
             <a href="profilo.html">Vai al profilo</a>
           </article>
         </div>
       </section>
 
-      <!-- Sezione funzioni -->
       <section>
         <h2>Come funziona</h2>
         <ol>
-          <li>Scegli una sezione dal menu: puoi usare tutto anche in modalità ospite</li>
-          <li>Se vuoi, accedi con delle credenziali</li>
-          <li>I dati relativi al tuo account si salveranno in locale nel tuo browser</li>
+          <li>Scegli una sezione dal menu: puoi usare tutto anche da ospite.</li>
+          <li>Se vuoi, accedi con uno username: dischi e punteggi saranno salvati a parte.</li>
+          <li>I dati restano nel tuo browser, non vanno a nessun server.</li>
         </ol>
       </section>
-
-      <!-- Sezione attività -->
 
       <section>
         <h2>La tua attività</h2>
         <ul class="stats">
           <li><strong id="stat-discs">0</strong> dischi in collezione</li>
-          <li><strong id="stat-guess">0 su 10</strong> a "indovina la nota"</li>
-          <li><strong id="stat-simon">0</strong> livelli a Simon musicale</li>
+          <li><strong id="stat-guess">0 su 10</strong> a Indovina la nota</li>
+          <li><strong id="stat-simon">0</strong> livelli a Simon</li>
         </ul>
       </section>
 
-      <!-- FAQ -->
-
       <section>
-        <h2>Domande Frequenti (FAQ)</h2>
+        <h2>Domande frequenti</h2>
         <div class="faq-item">
           <button class="faq-question">Serve fare il login?</button>
-          <p class="faq-answer">No, da ospite si usa tutto. Il login è simulato e serve solo a tenere separati i dati di chi usa lo stesso browser</p>
+          <p class="faq-answer">No, da ospite si usa tutto. Il login è simulato e serve solo a tenere separati i dati di chi usa lo stesso browser.</p>
         </div>
         <div class="faq-item">
           <button class="faq-question">Dove vengono salvati i dati?</button>
-          <p class="faq-answer">Nel localStorage del browser (prima idea)</p>
+          <p class="faq-answer">Nel localStorage del browser. Se cancelli i dati del browser li perdi.</p>
         </div>
         <div class="faq-item">
-          <button class="faq-question">Domanda 3</button>
-          <p class="faq-answer">Risposta 3</p>
+          <button class="faq-question">Da dove arrivano gli album?</button>
+          <p class="faq-answer">La ricerca usa l'API di MusicBrainz e le copertine arrivano dal Cover Art Archive. Puoi anche aggiungere i dischi a mano.</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Come suono con la tastiera?</button>
+          <p class="faq-answer">Nella pagina Strumenti usa A S D F G H J K per il pianoforte e Z X C V B N per il drum pad.</p>
         </div>
       </section>
     </main>
-
-    <!-- Footer -->
 
     <footer>
       <div class="footer-content">
         <div class="footer-col">
           <h3>SoundLab</h3>
-          <p>Strumenti, Giochi e collezione</p>
+          <p>Strumenti da suonare, giochi musicali e la tua collezione di vinili e CD, tutto in un posto solo.</p>
         </div>
         <div class="footer-col">
-          <h3>Naviga</h3>
+          <h3>Esplora</h3>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="strumenti.html">Strumenti</a></li>
+            <li><a href="minigiochi.html">Minigiochi</a></li>
             <li><a href="collezione.html">Collezione</a></li>
             <li><a href="profilo.html">Profilo</a></li>
           </ul>
         </div>
+        <div class="footer-col">
+          <h3>Informazioni</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li>
+              <a href="https://musicbrainz.org" target="_blank" rel="noopener"> MusicBrainz </a>
+            </li>
+            <li>
+              <a href="https://coverartarchive.org" target="_blank" rel="noopener"> Cover Art Archive </a>
+            </li>
+          </ul>
+        </div>
       </div>
-      <p class="footer-bottom">&copy;2026 SoundLab - Progetto d'esame di Web Development. I dati restano salvati solo nel tuo browser</p>
+      <p class="footer-bottom">&copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati restano salvati solo nel tuo browser.</p>
     </footer>
 
-    <!-- JS -->
     <script src="js/common.js"></script>
     <script src="js/home.js"></script>
   </body>

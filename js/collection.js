@@ -72,10 +72,21 @@ function renderShelf() {
   }
 }
 
-// Controllo dei duplicati?
+// Controllo dei duplicati
+
+function isDuplicate(title, artist, format) {
+  for (let i = 0; i < collection.length; i++) {
+    const disc = collection[i];
+    const sameTitle = disc.title.toLowerCase() === title.toLowerCase();
+    const sameArtist = disc.artist.toLowerCase() === artist.toLowerCase();
+    if (sameTitle && sameArtist && disc.format === format) return true;
+  }
+  return false;
+}
 
 // Aggiungi disco/cd (da poi implementare anche per la ricerca)
 function addDisc(title, artist, year, format, cover) {
+  if (isDuplicate(title, artist, format)) return false;
   collection.push({
     id: Date.now(),
     title: title,
