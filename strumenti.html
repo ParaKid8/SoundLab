@@ -28,51 +28,41 @@
       </nav>
     </header>
 
-    <!-- MAIN -->
-
     <main>
       <h1>Strumenti</h1>
-      <p>Clicca i tasti oppure suona</p>
+      <p>Clicca i tasti oppure usa la tastiera.</p>
 
-      <!-- VOLUME -->
       <div class="volume-control">
         <label for="volume">Volume</label>
         <input type="range" id="volume" min="0" max="1" step="0.05" value="0.6" />
         <span id="volume-value">60%</span>
       </div>
 
-      <!--  PIANOFORTE -->
       <section>
         <h2>Pianoforte</h2>
         <div id="piano" class="piano"></div>
-        <p class="hint">Tastiera: tasti vari</p>
+        <p class="hint">Tastiera: A S D F G H J K</p>
       </section>
 
-      <!-- DRUM MACHINE -->
       <section>
-        <h2>Drum Machine</h2>
+        <h2>Drum pad</h2>
         <div id="drum-pads" class="pads"></div>
-        <p class="hint">Tastiera: Tasti vari</p>
+        <p class="hint">Tastiera: Z X C V B N</p>
       </section>
 
       <section>
         <h2>Ultime note suonate</h2>
-        <p id="log-empty">Ancora nessuna nota suonata</p>
+        <p id="log-empty">Ancora nessuna nota suonata.</p>
         <ul id="played-log" class="log"></ul>
         <button id="clear-log" class="button secondary">Svuota registro</button>
       </section>
     </main>
 
-    <!-- FOOTER -->
-
-     <footer>
+    <footer>
       <div class="footer-content">
         <div class="footer-col">
           <h3>SoundLab</h3>
-          <p>
-            Strumenti da suonare, giochi musicali e la tua collezione di vinili
-            e CD, tutto in un posto solo.
-          </p>
+          <p>Strumenti da suonare, giochi musicali e la tua collezione di vinili e CD, tutto in un posto solo.</p>
         </div>
         <div class="footer-col">
           <h3>Esplora</h3>
@@ -84,12 +74,20 @@
             <li><a href="profilo.html">Profilo</a></li>
           </ul>
         </div>
-
-
-        <p class="footer-bottom">
-        &copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati
-        restano salvati solo nel tuo browser.
-      </p>
+        <div class="footer-col">
+          <h3>Informazioni</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li>
+              <a href="https://musicbrainz.org" target="_blank" rel="noopener"> MusicBrainz </a>
+            </li>
+            <li>
+              <a href="https://coverartarchive.org" target="_blank" rel="noopener"> Cover Art Archive </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati restano salvati solo nel tuo browser.</p>
     </footer>
 
     <script src="js/common.js"></script>

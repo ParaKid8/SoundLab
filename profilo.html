@@ -22,9 +22,7 @@
           <div class="user-area">
             <span id="user-name">Ospite</span>
             <a id="login-link" class="button small" href="login.html">Accedi</a>
-            <button id="logout-button" class="button small secondary hidden">
-              Esci
-            </button>
+            <button id="logout-button" class="button small secondary hidden">Esci</button>
           </div>
         </div>
       </nav>
@@ -35,9 +33,7 @@
 
       <section id="guest-box" class="card">
         <h2>Profilo ospite</h2>
-        <p>
-          Stai navigando senza accedere: i tuoi dati restano in questo browser.
-        </p>
+        <p>Stai navigando senza accedere: i tuoi dati restano in questo browser.</p>
         <a href="login.html" class="button">Accedi</a>
       </section>
 
@@ -57,15 +53,30 @@
         <button id="profile-logout" class="button secondary">Esci</button>
       </section>
 
+      <section>
+        <h2>Statistiche</h2>
+        <ul class="stats">
+          <li><strong id="profile-total">0</strong> dischi in collezione</li>
+          <li><strong id="profile-vinyl">0</strong> vinili</li>
+          <li><strong id="profile-cd">0</strong> CD</li>
+          <li><strong id="profile-guess">0 su 10</strong> a Indovina la nota</li>
+          <li><strong id="profile-simon">0</strong> livelli a Simon</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>I tuoi dati</h2>
+        <p>Cancella collezione e punteggi di questo profilo. Non si può annullare.</p>
+        <button id="reset-button" class="button secondary">Azzera i dati</button>
+        <p id="profile-message" class="message" aria-live="polite"></p>
+      </section>
+    </main>
 
     <footer>
       <div class="footer-content">
         <div class="footer-col">
           <h3>SoundLab</h3>
-          <p>
-            Strumenti da suonare, giochi musicali e la tua collezione di vinili
-            e CD, tutto in un posto solo.
-          </p>
+          <p>Strumenti da suonare, giochi musicali e la tua collezione di vinili e CD, tutto in un posto solo.</p>
         </div>
         <div class="footer-col">
           <h3>Esplora</h3>
@@ -77,12 +88,20 @@
             <li><a href="profilo.html">Profilo</a></li>
           </ul>
         </div>
-
-
-        <p class="footer-bottom">
-        &copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati
-        restano salvati solo nel tuo browser.
-      </p>
+        <div class="footer-col">
+          <h3>Informazioni</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li>
+              <a href="https://musicbrainz.org" target="_blank" rel="noopener"> MusicBrainz </a>
+            </li>
+            <li>
+              <a href="https://coverartarchive.org" target="_blank" rel="noopener"> Cover Art Archive </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2026 SoundLab - Progetto d'esame di Web Development. I dati restano salvati solo nel tuo browser.</p>
     </footer>
 
     <script src="js/common.js"></script>

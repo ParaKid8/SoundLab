@@ -11,11 +11,30 @@ if (user !== null) {
 }
 
 function showStats() {
+  const collection = getCollection();
   const scores = getScores();
+  let vinyl = 0;
+  collection.forEach(function (disc) {
+    if (disc.format === "Vinile") vinyl++;
+  });
 
+  document.getElementById("profile-total").textContent = collection.length;
+  document.getElementById("profile-vinyl").textContent = vinyl;
+  document.getElementById("profile-cd").textContent = collection.length - vinyl;
   document.getElementById("profile-guess").textContent = scores.guessBest + " su 10";
   document.getElementById("profile-simon").textContent = scores.simonBest;
 }
+
+document.getElementById("reset-button").addEventListener("click", function () {
+  if (!confirm("Vuoi cancellare collezione e punteggi di questo profilo?")) {
+    return;
+  }
+  localStorage.removeItem(getDataKey("soundlabCollection"));
+  localStorage.removeItem(getDataKey("soundlabScores"));
+  showStats();
+  const message = document.getElementById("profile-message");
+  showMessage(message, "Dati azzerati.", "success");
+});
 
 document.getElementById("profile-logout").addEventListener("click", logout);
 
