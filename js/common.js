@@ -1,10 +1,4 @@
 // LOGIN e salvoo dati in local_storage (per ora soluzione migliore)
-
-function showMessage(element, text, type) {
-  element.textContent = text;
-  element.className = "message " + type;
-}
-
 const userKey = "soundlabUser";
 
 function loadData(key, defaultValue) {
@@ -51,6 +45,13 @@ function saveScores(scores) {
   saveData(getDataKey("soundlabScores"), scores);
 }
 
+// Funzione condivisa per mostrare messaggi
+
+function showMessage(element, text, type) {
+  element.textContent = text;
+  element.className = "message " + type;
+}
+
 // COLLEZIONE
 
 function getCollection() {
@@ -67,6 +68,8 @@ function createDisc(format) {
   disc.innerHTML = '<div class="disc-label"><div class="disc-hole"></div></div>';
   return disc;
 }
+
+// Aggiorna navbar in base allo stato loggato dell'utente
 
 function updateNavbar() {
   const user = getCurrentUser();

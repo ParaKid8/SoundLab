@@ -10,11 +10,15 @@ const simonLevel = document.getElementById("simon-level");
 const simonPads = document.getElementById("simon-pads");
 const simonMessage = document.getElementById("simon-message");
 
+// Mostra punteggi
+
 function showRecords() {
   const scores = getScores();
   document.getElementById("guess-record").textContent = "Record: " + scores.guessBest + " su 10";
   document.getElementById("simon-record").textContent = "Record: " + scores.simonBest + " livelli";
 }
+
+// Creazione della nota corretta randomica
 
 function randomIndex(max) {
   return Math.floor(Math.random() * max);
@@ -24,6 +28,8 @@ let round = 0;
 let score = 0;
 let correctNote = null;
 let locked = true;
+
+// Stato attuale della partita
 
 function showStatus() {
   guessStatus.textContent = "Round " + round + " di 10 - Punti: " + score;
@@ -200,6 +206,8 @@ document.getElementById("tab-simon").addEventListener("click", function () {
   simonGame.classList.remove("hidden");
   guessGame.classList.add("hidden");
 });
+
+// Prendi dati utente
 
 const user = getCurrentUser();
 document.getElementById("player-info").textContent =
