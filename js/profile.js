@@ -25,6 +25,8 @@ function showStats() {
   document.getElementById("profile-simon").textContent = scores.simonBest;
 }
 
+// Bottone di reset per cancellare dal localStorage
+
 document.getElementById("reset-button").addEventListener("click", function () {
   if (!confirm("Vuoi cancellare collezione e punteggi di questo profilo?")) {
     return;
