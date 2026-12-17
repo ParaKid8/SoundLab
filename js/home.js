@@ -8,6 +8,7 @@ if (user !== null) {
 }
 
 const scores = getScores();
+document.getElementById("stat-discs").textContent = getCollection().length;
 document.getElementById("stat-guess").textContent = scores.guessBest + " su 10";
 document.getElementById("stat-simon").textContent = scores.simonBest;
 
