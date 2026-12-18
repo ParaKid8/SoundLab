@@ -15,7 +15,7 @@ const pads = [
   { name: "Piatto", file: "piatto", key: "n" },
 ];
 
-// Aggiunta Bottoni, poi invocata dal piano e dal pad
+// Update del volume
 
 function updateVolume() {
   const percent = Math.round(volume.value * 100);
@@ -39,6 +39,8 @@ function play(name, file, button) {
   if (log.children.length > 10) log.lastElementChild.remove();
   logEmpty.classList.add("hidden");
 }
+
+// Aggiunta bottoni
 
 function addButton(container, className, name, file, key) {
   const button = document.createElement("button");

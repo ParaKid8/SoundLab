@@ -1,4 +1,4 @@
-// Carico stattistiche in home
+// Carico statistiche in home
 
 const user = getCurrentUser();
 if (user !== null) {

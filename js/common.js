@@ -1,4 +1,4 @@
-// LOGIN e salvoo dati in local_storage (per ora soluzione migliore)
+// LOGIN e salvo dati in local_storage (per ora soluzione migliore)
 const userKey = "soundlabUser";
 
 function loadData(key, defaultValue) {

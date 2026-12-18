@@ -84,7 +84,7 @@ function isDuplicate(title, artist, format) {
   return false;
 }
 
-// Aggiungi disco/cd (da poi implementare anche per la ricerca)
+// Aggiunta disco (funzione condivisa con search.js)
 function addDisc(title, artist, year, format, cover) {
   if (isDuplicate(title, artist, format)) return false;
   collection.push({
@@ -109,7 +109,7 @@ function removeDisc(id) {
   showMessage(shelfMessage, "Disco rimosso dalla collezione.", "success");
 }
 
-// Validazione form e e invio simulato.
+// Validazione form e invio simulato.
 
 addForm.addEventListener("submit", function (event) {
   event.preventDefault();
